@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <style>
+    body{
+      background-image: url('image2.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+    }
+    h1{
+      color: #a88181;
+      text-align: center;
+    }
+    div{
+      display: flex;
+      align-items: center;
+    }
+    div form{
+      width: 600px;
+      height:auto;
+      margin: 0px auto;   
+      padding: 30px;
+      background-color: #222;
+      border-radius: 10px;
+    }
+    div h2{
+      color:rgb(238, 210, 234) ;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>SURVEY FORM</h1>
+  <div>
+  <form >
+    <h2>Let us know how we can improve</h2>
+    <table style="width: 100%;border-spacing: 10px; color: #f3ebeb;">
+      <tbody>
+        <tr>
+          <td style="text-align: right;"><label for="name">*Name</label></td>
+          <td><input type="text" id="name" placeholder="Enter Your name"></td>
+        </tr>
+        <tr>
+          <td style="text-align: right;"><label for="email">*Email</label></td>
+          <td><input type="email" id="email" placeholder="Enter Your Email"></td>
+        </tr>
+        <tr>
+          <td style="text-align: right;"><label for="age">*Age</label></td>
+          <td><input type="number" id="age" placeholder="Age"></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><input type="file" id="file"></td>
+        </tr>
+        <tr>
+          <td style="text-align: right;"><label for="">Which option best describes your current role?</label></td>
+          <td>
+            <select>
+              <option>Student</option>
+              <option>Employee</option>
+              <option>Fresher</option>
+              <option>Non-Employee</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: right;">
+            <label for="">How likely is it that you would recommend this program to a friend?</label>
+          </td>
+          <td>
+            <input type="radio" name="recommend" value="Definitely"> Definitely<br>
+            <input type="radio" name="recommend" value="Maybe"> Maybe<br>
+            <input type="radio" name="recommend" value="Not Sure"> Not Sure
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: right;"><label for="">What do you like most here?</label></td>
+          <td>
+            <select>
+              <option selected disabled>Select an option</option>
+              <option>Park</option>
+              <option>Library</option>
+              <option>3D Show</option>
+              <option>Games</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: right;"><label for="">What should be improved in the future (Check all that apply)</label></td>
+          <td>
+            <input type="checkbox" name="frontend"> <label>Front-end Projects</label><br>
+            <input type="checkbox" name="backend"> <label>Back-end Projects</label><br>
+            <input type="checkbox" name="data"> <label>Data Visualization</label>
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: right;"><label for="comments">Any Comments or Suggestions?</label></td>
+          <td><textarea id="comments" placeholder="Enter your comment here..." rows="3" cols="20"></textarea></td>
+        </tr>
+        <tr>
+          <td colspan=2 style="text-align: center;">
+            <input type="submit" value="Submit" style="text-align:center;background:rgb(180, 177, 177);padding:8px ;">
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </form>
+  </div>
+</body>
+</html>
